@@ -1,0 +1,11 @@
+{
+  "name": "Md. Akash Islam — Developer Portfolio",
+  "short_name": "AKASH.ISLAM",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c111c",
+  "theme_color": "#0c111c",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }
+  ]
+}

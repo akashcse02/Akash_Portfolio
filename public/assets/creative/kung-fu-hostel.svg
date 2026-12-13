@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+<defs>
+ <linearGradient id="sky" x1="120" y1="0" x2="1050" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#17263B"/><stop offset=".48" stop-color="#9B6657"/><stop offset="1" stop-color="#F1B47A"/></linearGradient>
+ <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(0 245 -245 0 865 205)" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE3B0" stop-opacity=".95"/><stop offset="1" stop-color="#FFB36F" stop-opacity="0"/></radialGradient>
+ <linearGradient id="mountain1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#52636B"/><stop offset="1" stop-color="#182B39"/></linearGradient>
+ <linearGradient id="mountain2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#354D54"/><stop offset="1" stop-color="#14232E"/></linearGradient>
+ <linearGradient id="lantern" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF0B7"/><stop offset="1" stop-color="#F18D4E"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="720" fill="url(#sky)"/>
+<rect width="1200" height="720" fill="url(#sun)"/>
+<circle cx="862" cy="213" r="102" fill="#FFE2AE" fill-opacity=".55" filter="url(#blur)"/>
+<circle cx="862" cy="213" r="68" fill="#FFE7BE" fill-opacity=".8"/>
+<path d="M0 390 160 255 274 343 424 205 586 370 744 245 894 357 1048 232 1200 356V720H0V390Z" fill="url(#mountain1)"/>
+<path d="m0 466 176-119 134 85 164-151 172 158 168-119 142 103 129-119 115 91v325H0V466Z" fill="url(#mountain2)"/>
+<path d="M0 560c160-42 267-24 390 8 168 44 286 32 420-12 142-46 259-30 390 8v156H0V560Z" fill="#101D28"/>
+<!-- distant hostel silhouette -->
+<g opacity=".9">
+ <path d="M785 405h302v160H785z" fill="#18212B"/>
+ <path d="m752 410 184-118 190 118H752Z" fill="#202B35"/>
+ <path d="m762 401 174-108 180 108" stroke="#C28B65" stroke-opacity=".55" stroke-width="8"/>
+ <path d="M826 448h42v75h-42zM912 448h42v75h-42zM998 448h42v75h-42z" fill="#E8A66D" fill-opacity=".48"/>
+ <path d="M930 464h36v101h-36z" fill="#0B151F"/>
+ <path d="M779 565h312" stroke="#D8A477" stroke-opacity=".42" stroke-width="4"/>
+</g>
+<!-- foreground roof and lanterns -->
+<path d="M0 580h1200v140H0z" fill="#0C1721"/>
+<path d="M0 590 165 520l155 70 145-54 145 54 145-66 145 66 145-54 155 54v130H0V590Z" fill="#14232D"/>
+<g filter="url(#glow)"><path d="M170 430h34v63h-34z" fill="url(#lantern)"/><path d="M158 431h58l-10-14h-38l-10 14Z" fill="#402E2B"/><path d="M184 405v-19" stroke="#D6A16E" stroke-width="3"/></g>
+<g opacity=".55" stroke="#F3C08A" stroke-width="2"><path d="M0 652h1200"/><path d="M70 690h1060"/></g>
+<!-- martial-arts silhouette, kept atmospheric rather than photographic -->
+<g transform="translate(445 325)">
+ <ellipse cx="88" cy="355" rx="125" ry="20" fill="#070D14" fill-opacity=".55"/>
+ <path d="M72 89c-34 4-50 30-47 63l16 79-49 82 30 17 77-84 12-65 37 72 77 39 19-28-70-61-23-89c-8-31-43-39-79-25Z" fill="#0B1520"/>
+ <circle cx="91" cy="53" r="35" fill="#0A131D"/>
+ <path d="M55 51c-8-34 14-62 47-61 25 1 42 17 43 42-21-8-40-10-57-2-11 5-21 13-33 21Z" fill="#101B26"/>
+ <path d="M47 121 0 75l-58-7-6-25 81 2 58 40" stroke="#0B1520" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="m132 120 63-55 55 8 6-24-78-12-83 58" stroke="#0B1520" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="m52 292-22 62-57 22 9 22 91-13 43-73" fill="#0B1520"/>
+ <path d="m119 288 45 61 60 6 2 23-91 7-70-67" fill="#0B1520"/>
+ <path d="M57 119c19 15 52 18 76 4" stroke="#C88E69" stroke-opacity=".45" stroke-width="5"/>
+</g>
+<g fill="#FFE1AD" fill-opacity=".7"><circle cx="314" cy="185" r="2"/><circle cx="368" cy="234" r="2"/><circle cx="1070" cy="170" r="2"/><circle cx="1005" cy="280" r="2"/><circle cx="720" cy="155" r="2"/></g>
+<rect x="18" y="18" width="1164" height="684" rx="12" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="2"/>
+</svg>

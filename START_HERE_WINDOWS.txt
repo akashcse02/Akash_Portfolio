@@ -1,0 +1,44 @@
+AKASH ISLAM PORTFOLIO — WINDOWS QUICK START
+===========================================
+
+REQUIREMENTS
+- Node.js 20 LTS or newer (npm is included)
+- Internet connection for the first npm install
+- MongoDB Atlas or local MongoDB only if you need the Admin dashboard and database-backed contact inbox
+
+FIRST RUN
+1. Extract the ZIP file to a normal folder, for example:
+   C:\Projects\akash-islam-portfolio
+2. Open the extracted folder.
+3. Double-click setup-windows.bat and wait for both npm installs to finish.
+4. Open backend\.env in a text editor.
+   - Set MONGO_URI if you want Admin and stored contact messages.
+   - Set ADMIN_EMAIL to your own admin email.
+   - Set ADMIN_PASSWORD to a strong password of at least 12 characters.
+   - Set JWT_SECRET to a random secret of at least 32 characters.
+   - SMTP and GEMINI_API_KEY are optional integrations.
+5. Double-click start-dev-windows.bat.
+6. Open http://localhost:5173
+
+ADMIN
+- URL: http://localhost:5173/admin
+- MongoDB and the Admin credentials in backend\.env must be configured first.
+- The server creates the initial Admin account on first successful database connection when the configured email/password meet the requirements.
+
+API CHECK
+- http://localhost:4000/api/health
+- A response with status "ok" means the API process is running.
+- database "disconnected" means MongoDB is not connected; the portfolio itself can still load using its bundled project data.
+
+IF INSTALLATION FAILS
+- Check `node -v` and `npm -v` in PowerShell.
+- Use Node.js 20 LTS or newer.
+- Make sure npm can reach the package registry.
+- Run `npm install` in the project root, then `npm install` inside the backend folder.
+
+DESIGN UPDATE
+- Hero name is a single text element, shown once at a time, travelling left-to-right.
+- It restarts only after the full name has exited the right edge; there is no adjacent duplicate name.
+- Diagonal glass/cross-reflection is applied to the name, portrait and project hover previews.
+- Sora display typography, DM Sans body typography and Hind Siliguri Bangla typography are used.
+- Creative gallery covers are original vector concept artwork, not claimed as actual video screenshots.

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+<defs>
+ <linearGradient id="night" x1="130" y1="0" x2="1050" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#25243D"/><stop offset=".52" stop-color="#171B2B"/><stop offset="1" stop-color="#080D17"/></linearGradient>
+ <radialGradient id="moonGlow" cx="0" cy="0" r="1" gradientTransform="matrix(0 275 -275 0 905 188)" gradientUnits="userSpaceOnUse"><stop stop-color="#D8D7E9" stop-opacity=".55"/><stop offset="1" stop-color="#A6A7D6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#A7AEC8" stop-opacity="0"/><stop offset="1" stop-color="#A7AEC8" stop-opacity=".22"/></linearGradient>
+ <linearGradient id="house" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#353449"/><stop offset="1" stop-color="#111521"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="720" fill="url(#night)"/>
+<rect width="1200" height="720" fill="url(#moonGlow)"/>
+<circle cx="906" cy="187" r="94" fill="#D9D7E6" fill-opacity=".8"/>
+<circle cx="940" cy="160" r="94" fill="#24243B"/>
+<g fill="#C7C9DB" fill-opacity=".62"><circle cx="180" cy="105" r="2"/><circle cx="264" cy="172" r="1.5"/><circle cx="406" cy="90" r="2"/><circle cx="560" cy="154" r="1.5"/><circle cx="1085" cy="85" r="2"/><circle cx="1015" cy="298" r="1.5"/><circle cx="710" cy="82" r="1.5"/></g>
+<!-- forest line -->
+<g fill="#0B111C"><path d="m0 550 90-220 90 220h-48l66 170H0V550Z"/><path d="m100 570 100-260 100 260h-52l70 150H78l74-150h-52Z"/><path d="m930 550 90-230 90 230h-50l66 170H850l74-170h-48Z"/><path d="m1050 565 75-200 75 200h-42l54 155h-174l54-155h-42Z"/></g>
+<!-- old house -->
+<g>
+ <path d="M356 390 606 230l252 160v265H356V390Z" fill="url(#house)" stroke="#626078" stroke-opacity=".65" stroke-width="5"/>
+ <path d="m310 400 296-205 296 205" stroke="#77728A" stroke-width="15" stroke-linejoin="round"/>
+ <path d="M455 430h112v225H455zM686 430h112v225H686z" fill="#151A29" stroke="#55536B" stroke-width="4"/>
+ <path d="M482 454h58v72h-58zM713 454h58v72h-58z" fill="#D6B77D" fill-opacity=".25"/>
+ <path d="M594 438h90v217h-90z" fill="#0A101A" stroke="#77718B" stroke-width="4"/>
+ <circle cx="665" cy="548" r="6" fill="#D8BD8A"/>
+ <path d="M380 390h452" stroke="#A29BB3" stroke-opacity=".5" stroke-width="3"/>
+</g>
+<!-- glowing upper window -->
+<path d="M577 320h58v67h-58z" fill="#D7C49B" fill-opacity=".55" filter="url(#soft)"/>
+<path d="M583 325h47v57h-47z" fill="#E7D3A5" fill-opacity=".65"/>
+<path d="M606 325v57M583 354h47" stroke="#343244" stroke-width="4"/>
+<!-- low rolling fog -->
+<path d="M0 565c176-74 298 18 448-10 170-32 256-71 407-25 132 41 236-2 345-20v210H0V565Z" fill="url(#fog)"/>
+<path d="M0 620c180-52 305 18 474-5 182-25 296-54 450-16 105 26 188 14 276-6v127H0V620Z" fill="#B9BED1" fill-opacity=".10" filter="url(#soft)"/>
+<!-- winding path -->
+<path d="M540 720c26-84 8-124 67-170 34-27 42-47 40-76 53 45 59 83 28 121-34 42-30 76-11 125H540Z" fill="#25293A"/>
+<path d="M608 720c10-67 1-105 34-144" stroke="#9A9CB5" stroke-opacity=".2" stroke-width="5" stroke-linecap="round"/>
+<!-- foreground branches -->
+<g stroke="#070D17" stroke-width="13" stroke-linecap="round"><path d="M45 0c54 97 52 160 17 246M58 112l-40 25M67 162l55 26M115 0c-16 90 4 144 52 205M114 98l-37 14"/><path d="M1155 0c-52 90-53 166-21 248m-7-124 46 18m-57 38-47 31"/></g>
+<rect x="18" y="18" width="1164" height="684" rx="12" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="2"/>
+</svg>
